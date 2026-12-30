@@ -4,6 +4,7 @@
 Classic games remade with a twist. Free to play in the browser.
 
 [![العب](https://img.shields.io/badge/Play-FFC62E?style=for-the-badge&logo=gamejolt&logoColor=000)](https://pixelawy.github.io/retro-games/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@playpixelawy)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/playpixelawy)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/2Mv3CFjvHY)
 [![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/playpixelawy)

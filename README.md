@@ -1,7 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/Pixelawy/retro-games/main/brand/logo.png" width="380" alt="بكسلاوي Pixelawy">
-
-**لعبة من زمان.. كل يوم بشكل جديد**
+<img src="banner.png" width="100%" alt="بكسلاوي Pixelawy: لعبة من زمان كل يوم بشكل جديد">
 
 Classic games remade with a twist. Free to play in the browser.
 

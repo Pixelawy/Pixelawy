@@ -1,0 +1,14 @@
+<div align="center">
+<img src="https://raw.githubusercontent.com/Pixelawy/retro-games/main/brand/logo.png" width="380" alt="بكسلاوي Pixelawy">
+
+**لعبة من زمان.. كل يوم بشكل جديد**
+
+Classic games remade with a twist. Free to play in the browser.
+
+[![العب](https://img.shields.io/badge/Play-FFC62E?style=for-the-badge&logo=gamejolt&logoColor=000)](https://pixelawy.github.io/retro-games/)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/playpixelawy)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/playpixelawy/)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@awypichjwib)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://pixelawy.itch.io)
+
+</div>
